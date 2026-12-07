@@ -37,3 +37,34 @@ Portability note: this folder-separation idea applies in any language — Java/C
 🧩 Where This Fits in QuestForge
 
 This is the foundation everything else sits on. Every level from here forward adds files into this exact structure.
+
+
+🔨 The Build (Hands-On, Python)
+
+Create this structure:
+
+```
+
+questforge/
+
+├── domain/
+
+│ ├── __init__.py
+
+│ └── character.py # empty Character stub for now
+
+├── patterns/
+
+│ └── __init__.py
+
+├── infra/
+
+│ └── __init__.py
+
+├── tests/
+
+│ └── __init__.py
+
+├── play.py
+
+└── README.md
