@@ -1,5 +1,5 @@
 class Character:
-    def _init_(self,name:str,health:int,attack_power:int):
+    def __init__(self,name:str,health:int,attack_power:int):
         self.name=name
         self.health=health
         self.attack_power=attack_power
