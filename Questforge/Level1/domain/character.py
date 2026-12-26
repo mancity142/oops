@@ -9,3 +9,6 @@ class Character:
         target.health-=self.attack_power
         print(f"{self.name}attacks {target.name}for {self.attack_power}damage!")
 
+    def heal(self,amount:int)->None:
+        self.health+=amount
+        print(f"{self.name} heals for {amount} HP")
